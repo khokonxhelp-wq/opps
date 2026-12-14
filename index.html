@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OppsVlog MCP Studio</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="mark">O</span><div><b>OppsVlog</b><small>MCP VIDEO STUDIO</small></div></div><span class="status"><i></i> Server dashboard</span></header>
+  <main>
+    <section class="hero"><p class="eyebrow">CLAUDE AI · REMOTE MCP</p><h1>Turn an idea into<br><em>a video direction.</em></h1><p class="lead">Connect Claude to OppsVlog, create a production plan, and render a basic storyboard MP4.</p>
+      <div class="endpoint"><div><small>YOUR MCP ENDPOINT</small><code id="endpoint">Loading…</code></div><button id="copyEndpoint">Copy</button></div>
+    </section>
+    <section class="grid">
+      <article class="panel"><div class="panel-head"><div><p class="eyebrow">01 / CREATE</p><h2>Video storyboard</h2></div><span class="spark">✦</span></div>
+        <form id="videoForm">
+          <label>Video idea<textarea id="idea" required minlength="5" maxlength="1000" placeholder="যেমন: বাংলাদেশের নদী ও প্রকৃতি নিয়ে ৩০ সেকেন্ডের একটি ভিডিও…"></textarea></label>
+          <div class="fields"><label>Visual style<select id="style"><option value="cinematic">Cinematic</option><option value="neon">Neon</option><option value="minimal">Minimal</option><option value="warm">Warm</option></select></label><label>Language<select id="language"><option>Bengali</option><option>English</option></select></label></div>
+          <label>Duration <select id="duration"><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select></label>
+          <button class="primary" type="submit">Generate storyboard MP4 <span>↗</span></button>
+        </form>
+        <div id="jobResult" class="result hidden"></div>
+      </article>
+      <article class="panel side"><p class="eyebrow">02 / CONNECT</p><h2>Connect with Claude</h2><p class="muted">In Claude, add a custom remote MCP connector and paste your deployed HTTPS MCP endpoint.</p>
+        <ol><li>Deploy this project to Render.</li><li>Copy the HTTPS endpoint shown above.</li><li>In Claude settings, add a remote MCP integration.</li><li>Authorize the connection if prompted.</li></ol>
+        <div class="tip"><b>Available MCP tools</b><p><code>create_video_plan</code> — creative direction and scene plan.</p><p><code>create_video_job</code> — queue a storyboard MP4.</p></div>
+        <a class="support" href="https://t.me/oppsVlog" target="_blank" rel="noreferrer">Support on Telegram ↗</a>
+      </article>
+    </section>
+    <footer>OppsVlog MCP Server · Keep your deployment URL private if you later add authentication.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body></html>

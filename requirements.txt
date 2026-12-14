@@ -1,0 +1,6 @@
+# Exact versions confirmed installed successfully in the supplied Render build log.
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+mcp==1.30.0
+pillow==11.3.0
+pydantic==2.14.4
